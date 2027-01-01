@@ -1,6 +1,6 @@
 # sangojpn-brand-assets
 
-Public brand logos and per-article Open Graph PNGs for [sangojpn.com](https://www.sangojpn.com/).
+Public SangoTechnology brand logos and per-article Open Graph PNGs for [sangojpn.com](https://www.sangojpn.com/).
 
 **Why public?** The main pipeline repo `sangojpnet/ai-tech-brief` is private. Blogger / social
 thumbnails need HTTPS URLs that work without GitHub auth. This repo holds only logos and
@@ -9,17 +9,17 @@ generated OG images — no secrets, no source code.
 ## Public URLs
 
 - Logo (header / fallback):  
-  `https://raw.githubusercontent.com/sangojpnet/sangojpn-brand-assets/main/brand/logo-horizontal-white-2000.png`
+  `https://raw.githubusercontent.com/sangogemini/sangojpn-brand-assets/main/brand/sangotechnology-horizontal-white-2000.png`
 - Per-article OG:  
-  `https://raw.githubusercontent.com/sangojpnet/sangojpn-brand-assets/main/og/<name>.png`
+  `https://raw.githubusercontent.com/sangogemini/sangojpn-brand-assets/main/og/<name>.png`
 
 Optional CDN mirror (jsDelivr):  
-`https://cdn.jsdelivr.net/gh/sangojpnet/sangojpn-brand-assets@main/brand/logo-horizontal-white-2000.png`
+`https://cdn.jsdelivr.net/gh/sangogemini/sangojpn-brand-assets@main/brand/sangotechnology-horizontal-white-2000.png`
 
 ## Layout
 
 ```
-brand/   # static Sangojpn logos
+brand/   # static SangoTechnology logos
 og/      # generated 1200×630 PNGs (AI & Tech Brief, X repost digest, …)
 ```
 
